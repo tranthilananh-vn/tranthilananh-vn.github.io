@@ -6,6 +6,7 @@
   var KEY = 'lang';
 
   var vi = {
+    'name': 'Trần Thị Lan Anh',
     'meta.home': 'Trần Thị Lan Anh · Sinh viên Quản lý Kinh tế',
 
     'nav.home': 'Trang chủ',
