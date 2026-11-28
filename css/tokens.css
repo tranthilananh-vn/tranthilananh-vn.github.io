@@ -7,20 +7,15 @@
    ========================================================================== */
 
 :root {
-  /* ---- neutrals ------------------------------------------------------- */
-  --paper: #f3f2f2;
-  --ink: #201e1d;
-  --surface: #eceae4;
+  /* ---- neutrals (navy ink palette) ------------------------------------ */
+  --paper: #f4f6f9;
+  --ink: #14213d;
+  --surface: #e6eaf1;
 
   /* ---- 2) ACCENT ------------------------------------------------------
-     Ships as plain ink: no color, no shared brand. Pick one (light + dark
-     values; the dark one needs to be lighter so it stays readable).        */
-  --accent-light: #201e1d;
-  --accent-dark: #f3f2f2;
-  /* --accent-light: #2545d3;  --accent-dark: #8aa2ff;   cobalt  */
-  /* --accent-light: #1e6f50;  --accent-dark: #6fd1a8;   forest  */
-  /* --accent-light: #b4552d;  --accent-dark: #f0a07c;   rust    */
-  /* --accent-light: #6d28d9;  --accent-dark: #b99bff;   violet  */
+     Light + dark values; the dark one is lighter so it stays readable.     */
+  --accent-light: #2a5caa;
+  --accent-dark: #8fb0e0;
   --accent: var(--accent-light);
 
   /* ---- 1) TYPE PACK 01 · GROTESK (default, STEM) ---------------------- */
@@ -68,8 +63,8 @@ html[data-pack="serif"] {
 
 /* ---- dark mode (toggle in the footer) ---------------------------------- */
 html[data-theme="dark"] {
-  --paper: #141312;
-  --ink: #f3f2f2;
-  --surface: #1d1b19;
+  --paper: #0f1724;
+  --ink: #eef2f8;
+  --surface: #172134;
   --accent: var(--accent-dark);
 }

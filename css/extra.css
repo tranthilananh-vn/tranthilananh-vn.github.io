@@ -15,3 +15,10 @@
 .lang-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
 
 .foot span { white-space: nowrap; }
+
+/* Show the portrait in full colour */
+.portrait img {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+}
