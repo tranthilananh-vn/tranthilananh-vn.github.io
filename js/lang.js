@@ -10,7 +10,7 @@
     'meta.home': 'Trần Thị Lan Anh · Sinh viên Quản lý Kinh tế',
 
     'nav.home': 'Trang chủ',
-    'nav.about': 'Giới thiệu',
+    'nav.about': 'Về tôi',
     'nav.research': 'Nghiên cứu &amp; Dự án',
     'nav.achievements': 'Thành tích &amp; Chứng chỉ',
 
@@ -29,8 +29,9 @@
     'home.contact': 'Liên hệ',
     'home.contact.p': 'Sẵn sàng hợp tác nghiên cứu, thực tập và các cơ hội học thuật. Cách liên hệ tốt nhất là qua email.',
 
-    'about.title': 'Giới thiệu · Trần Thị Lan Anh',
-    'about.h1': 'Giới thiệu',
+    'about.title': 'Về tôi · Trần Thị Lan Anh',
+    'about.h1': 'Về tôi',
+    'about.cert': 'Xem giấy chứng nhận →',
     'about.me': 'Sinh viên năm cuối ngành Kinh tế tại Trường Đại học Thương Mại, quan tâm đến nghiên cứu học thuật, kinh doanh quốc tế, phân tích kinh doanh và chuyển đổi số. Có kinh nghiệm điều phối dự án nghiên cứu, tổng quan tài liệu, thiết kế khảo sát, phân tích dữ liệu và tìm hiểu các ứng dụng AI. Mong muốn vận dụng tư duy nghiên cứu và phân tích để giải quyết các vấn đề kinh doanh và kinh tế - xã hội.',
 
     'about.edu.h': 'Học vấn',
