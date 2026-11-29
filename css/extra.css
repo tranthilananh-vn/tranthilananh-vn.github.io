@@ -86,9 +86,8 @@
   .shots-2, .shots-3, .shots-4 { grid-template-columns: 1fr; }
 }
 
-/* English original title, shown only when the site is in Vietnamese */
-.orig-title { max-width: 62ch; margin: 6px auto 0; font-style: italic; font-size: .92em; opacity: .8; }
-html[lang="en"] .orig-title { display: none; }
+/* Project title in the other language, shown in italics under the main title (both EN and VI) */
+.alt-title { max-width: 62ch; margin: 6px auto 0; font-style: italic; font-size: .92em; opacity: .8; }
 
 /* Achievements page */
 .shots-1 { grid-template-columns: minmax(0, 420px); justify-content: center; }
