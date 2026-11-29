@@ -92,7 +92,7 @@
     'about.ex5.t': 'Trại hè trực tuyến Đại học Hồ Bắc',
     'about.ex6.w': '10/2023 – 12/2023',
     'about.ex6.o': 'Câu lạc bộ Kinh tế và Kinh doanh Quốc tế, Trường Đại học Thương Mại',
-    'about.ex6.t': 'Thành viên nhóm Nội dung'
+    'about.ex6.t': 'Thành viên Ban Nội dung'
   };
 
   function getLang() {
