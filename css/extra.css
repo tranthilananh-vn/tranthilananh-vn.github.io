@@ -51,3 +51,6 @@
 .skills-grid .col { text-align: center; }
 .skills-grid .col p { max-width: 36ch; }
 @media (max-width: 640px) { .skills-grid { grid-template-columns: 1fr; } }
+
+/* Long paragraphs: straight edges on both sides. Add class="justify" to any long text block. */
+.justify { text-align: justify; text-justify: inter-word; }
