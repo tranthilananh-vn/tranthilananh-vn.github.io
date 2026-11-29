@@ -54,3 +54,87 @@
 
 /* Long paragraphs: straight edges on both sides. Add class="justify" to any long text block. */
 .justify { text-align: justify; text-justify: inter-word; }
+
+/* Research & Projects cards */
+.project .role { font-weight: 600; }
+.project .host { max-width: 62ch; margin-left: auto; margin-right: auto; font-size: .95em; }
+.project .award { margin-top: 16px; text-align: center; }
+.project .award strong { color: var(--accent); }
+
+.shots {
+  display: grid;
+  gap: 12px;
+  margin: 22px auto 0;
+  max-width: var(--wide);
+}
+.shots-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shots-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.shots-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.shots a {
+  display: block;
+  background: var(--surface);
+  border-radius: 6px;
+  overflow: hidden;
+}
+.shots img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;   /* show the whole image, never crop */
+}
+@media (max-width: 640px) {
+  .shots-2, .shots-3, .shots-4 { grid-template-columns: 1fr; }
+}
+
+/* English original title, shown only when the site is in Vietnamese */
+.orig-title { max-width: 62ch; margin: 6px auto 0; font-style: italic; font-size: .92em; opacity: .8; }
+html[lang="en"] .orig-title { display: none; }
+
+/* Achievements page */
+.shots-1 { grid-template-columns: minmax(0, 420px); justify-content: center; }
+.award-entry .shots { margin-top: 16px; }
+
+.certs {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 32px 28px;
+  max-width: var(--wide);
+  margin: 0 auto;
+}
+.cert { flex: 1 1 260px; max-width: 300px; margin: 0; text-align: center; scroll-margin-top: 24px; }
+.cert a { display: block; background: var(--surface); border-radius: 6px; overflow: hidden; }
+.cert img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+.cert .cap-t { margin: 12px 0 2px; font-weight: 600; }
+.cert .cap-o { margin: 0; font-size: .9em; }
+.cert .cap-d { margin: 2px 0 0; font-size: .85em; opacity: .8; }
+
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  max-width: var(--wide);
+  margin: 0 auto;
+}
+.gallery a { display: block; overflow: hidden; border-radius: 6px; background: var(--surface); }
+.gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+@media (max-width: 640px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+/* Scroll reveal (only active when js-motion is set on <html>) */
+.js-motion .hero > *,
+.js-motion .section-head,
+.js-motion .prose,
+.js-motion .entry,
+.js-motion .col,
+.js-motion .cert,
+.js-motion .gallery a,
+.js-motion .btn-row,
+.js-motion .more {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity .8s ease var(--d, 0ms), transform .8s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms);
+}
+.js-motion .is-in { opacity: 1 !important; transform: none !important; }
+@media (prefers-reduced-motion: reduce) {
+  .js-motion * { transition: none !important; }
+}
