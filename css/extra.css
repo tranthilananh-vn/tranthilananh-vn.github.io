@@ -22,3 +22,13 @@
   mix-blend-mode: normal !important;
   opacity: 1 !important;
 }
+
+/* About page */
+.bullets { margin: 12px 0 0; padding-left: 1.1em; list-style: disc; }
+.bullets li { margin: 0 0 6px; max-width: var(--measure); }
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(24px, 4vw, 48px);
+}
+@media (max-width: 640px) { .skills-grid { grid-template-columns: 1fr; } }
