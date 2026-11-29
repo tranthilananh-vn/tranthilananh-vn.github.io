@@ -33,7 +33,7 @@
   text-align: left;
   border-left: 2px solid var(--accent);
 }
-.details li { margin: 0 0 10px; }
+.details li { margin: 0 0 10px; text-align: justify; text-justify: inter-word; }
 .details li:last-child { margin-bottom: 0; }
 
 .cert-link { margin-top: 6px; font-size: .9em; }
