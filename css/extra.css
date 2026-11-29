@@ -157,3 +157,15 @@
 }
 .awards-grid .shots-1 { grid-template-columns: minmax(0, 340px); }
 @media (max-width: 720px) { .entries.awards-grid { grid-template-columns: 1fr; } }
+
+/* Home highlights: four across on desktop, 2 x 2 on small screens */
+.cols3.highlights {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 40px);
+  max-width: var(--wide);
+  margin-left: auto;
+  margin-right: auto;
+}
+.highlights h3 { font-size: clamp(1.1rem, 2vw, 1.5rem); line-height: 1.15; }
+@media (max-width: 860px) { .cols3.highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
