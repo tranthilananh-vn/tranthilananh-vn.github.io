@@ -1,0 +1,53 @@
+/* Additions on top of the Sciencefolio template. */
+.nav { flex-wrap: wrap; row-gap: 6px; }
+
+.lang-toggle {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0 0 0 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+.lang-toggle span { opacity: .55; }
+.lang-toggle .is-active { opacity: 1; font-weight: 700; }
+.lang-toggle:focus-visible { outline: 2px solid currentColor; outline-offset: 3px; }
+
+.foot span { white-space: nowrap; }
+
+/* Show the portrait in full colour */
+.portrait img {
+  filter: none !important;
+  mix-blend-mode: normal !important;
+  opacity: 1 !important;
+}
+
+/* About page */
+/* Details under an entry: left-aligned column, no bullets, thin accent rule */
+.details {
+  list-style: none;
+  margin: 14px auto 0;
+  padding: 0 0 0 16px;
+  max-width: 62ch;
+  text-align: left;
+  border-left: 2px solid var(--accent);
+}
+.details li { margin: 0 0 10px; text-align: justify; text-justify: inter-word; }
+.details li:last-child { margin-bottom: 0; }
+
+.cert-link { margin-top: 6px; font-size: .9em; }
+
+/* Keep every column block centred and even */
+.col p { margin-left: auto; margin-right: auto; text-align: center; }
+.col .tags { justify-content: center; }
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(28px, 4vw, 56px);
+  align-items: start;
+}
+.skills-grid .col { text-align: center; }
+.skills-grid .col p { max-width: 36ch; }
+@media (max-width: 640px) { .skills-grid { grid-template-columns: 1fr; } }
