@@ -3,106 +3,180 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>About · Alex Morgan</title>
-<meta name="description" content="Biography, education and experience of Alex Morgan.">
+<title data-i18n="about.title">About · Tran Thi Lan Anh</title>
+<meta name="description" content="About Tran Thi Lan Anh: education, work experience, skills, languages and extracurricular activities.">
 <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600;700;800&family=IBM+Plex+Mono:wght@400;600&family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..700&display=swap">
-<link rel="stylesheet" href="css/tokens.css">
+<link rel="stylesheet" href="css/tokens.css?v=5">
 <link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/extra.css?v=5">
 <script src="js/theme.js"></script>
+<script src="js/lang.js?v=5" defer></script>
 </head>
 <body>
 
 <nav class="nav" aria-label="Main">
-  <!-- EDIT: your name; links back to the home page -->
-  <a class="nav-name" href="index.html">Alex Morgan</a>
-  <a href="about.html" aria-current="page">About</a>
-  <a href="research.html">Research</a>
-  <a href="work.html">Work</a>
+  <a href="index.html" data-i18n="nav.home">Home</a>
+  <a href="about.html" aria-current="page" data-i18n="nav.about">About</a>
+  <a href="research.html" data-i18n="nav.research">Research &amp; Projects</a>
+  <a href="achievements.html" data-i18n="nav.achievements">Achievements &amp; Certificates</a>
+  <button type="button" class="lang-toggle" data-lang-toggle aria-label="Switch language"><span data-lang="en">EN</span> | <span data-lang="vi">VI</span></button>
 </nav>
 
 <main>
-  <header class="page-head">
-    <h1>About</h1>
-    <hr class="short-rule">
+  <header class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <h1 data-i18n="about.h1">About</h1>
+        <hr class="short-rule">
+      </div>
+      <p class="prose" data-i18n="about.me">Final-year Economics student at Thuongmai University with interests in academic research, international business, business analysis, and digital transformation. Experienced in coordinating research projects, conducting literature reviews, designing surveys, analyzing data, and exploring AI applications. Interested in applying research and analytical thinking to address business and socio-economic challenges.</p>
+    </div>
   </header>
 
-  <section class="section flush-top">
-    <div class="prose">
-      <!-- EDIT: two or three paragraphs. Who you are, what you work on, what you want people to ask you about. -->
-      <p>Start with who you are and the question that organises your work. Two or three sentences that a smart person from another field could follow.</p>
-      <p>Then a little of how you got here — the training, the turn that changed your direction, the places you've worked. Keep it human; the CV has the full list.</p>
-      <p>Close with what you're looking for: collaborators, students, data, an invitation to speak. Readers skim, so tell them what to do next.</p>
-    </div>
-    <div class="btn-row">
-      <a class="btn" href="files/cv.pdf">Download CV</a>
-      <a class="btn btn-line" href="index.html#contact">Get in touch</a>
-    </div>
-  </section>
-
-  <!-- ============ EDUCATION ============ -->
-  <section class="section" aria-labelledby="edu-h">
+  <section class="section tint" aria-labelledby="edu-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="edu-h">Education</h2>
+        <h2 id="edu-h" data-i18n="about.edu.h">Education</h2>
         <hr class="short-rule">
       </div>
       <div class="entries">
         <article class="entry">
-          <p class="when">2019 · University name</p>
-          <h3>PhD, Your Subject</h3>
-          <p>Thesis title, or one line on what the doctorate was about.</p>
-        </article>
-        <article class="entry">
-          <p class="when">2015 · University name</p>
-          <h3>MSc, Your Subject</h3>
-        </article>
-        <article class="entry">
-          <p class="when">2013 · University name</p>
-          <h3>BSc, Your Subject</h3>
+          <p class="when" data-i18n="about.edu.when">Aug 2023 – Jun 2027 (Expected)</p>
+          <h3 data-i18n="about.edu.school">Thuongmai University (TMU)</h3>
+          <p data-i18n="about.edu.prog">Economic Management, Faculty of Economics</p>
+          <ul class="bullets">
+            <li data-i18n="about.edu.gpa">Current GPA: 3.46/4.0</li>
+            <li data-i18n="about.edu.s1">Recipient of the Excellent Academic Scholarship 2025 (ranked in the top 10% of the faculty).</li>
+            <li data-i18n="about.edu.s2">Recipient of the Huong Sen Group Scholarship 2025 (selected as one of 15 cross-faculty representatives).</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ EXPERIENCE ============ -->
-  <section class="section tint" aria-labelledby="exp-h">
+  <section class="section" aria-labelledby="work-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="exp-h">Experience</h2>
+        <h2 id="work-h" data-i18n="about.work.h">Work experience</h2>
         <hr class="short-rule">
       </div>
       <div class="entries">
         <article class="entry">
-          <p class="when">2022 – now · Institution</p>
-          <h3>Current role</h3>
-          <p>One line on what you do there and what you've built or shown.</p>
+          <p class="when" data-i18n="about.ct.when">Apr 2026 – Aug 2026</p>
+          <h3 data-i18n="about.ct.role">Part-time Customer Service Representative</h3>
+          <p data-i18n="about.ct.org">Chunghwa Telecom Vietnam Co., Ltd.</p>
+          <ul class="bullets">
+            <li data-i18n="about.ct.b1">Advised customers on SIM card products, service packages, and related telecommunications services.</li>
+            <li data-i18n="about.ct.b2">Addressed customer inquiries and supported the resolution of service-related issues.</li>
+            <li data-i18n="about.ct.b3">Developed customer communication, active listening, and problem-solving skills through direct customer interactions.</li>
+          </ul>
         </article>
         <article class="entry">
-          <p class="when">2019 – 2022 · Institution</p>
-          <h3>Previous role</h3>
+          <p class="when" data-i18n="about.ez.when">May 2025 – Sep 2025</p>
+          <h3 data-i18n="about.ez.role">Marketing Intern</h3>
+          <p data-i18n="about.ez.org">EZ Education Investment &amp; Development JSC</p>
+          <ul class="bullets">
+            <li data-i18n="about.ez.b1">Leveraged and managed 8 Facebook groups (3,000 – 50,000+ members) to identify and engage potential customers.</li>
+            <li data-i18n="about.ez.b2">Supported the implementation of 2 marketing campaigns to attract and increase brand awareness.</li>
+            <li data-i18n="about.ez.b3">Moderated, reviewed, and approved user-generated content to ensure quality and compliance.</li>
+            <li data-i18n="about.ez.b4">Developed and optimized content tailored to target audiences, achieving posts with 10,000+ reach.</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <!-- ============ TALKS & HONOURS ============ -->
-  <section class="section" aria-labelledby="hon-h">
+  <section class="section tint" aria-labelledby="skills-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="hon-h">Talks &amp; honours</h2>
+        <h2 id="skills-h" data-i18n="about.sk.h">Skills</h2>
+        <hr class="short-rule">
+      </div>
+      <div class="skills-grid">
+        <article class="col">
+          <h3 data-i18n="about.sk1.t">Research &amp; analysis</h3>
+          <p data-i18n="about.sk1.d">Market research, literature review and data analysis. Currently developing skills in Excel, Power BI and SQL.</p>
+          <div class="tags"><span class="tag">Excel</span><span class="tag">Power BI</span><span class="tag">SQL</span></div>
+        </article>
+        <article class="col">
+          <h3 data-i18n="about.sk2.t">Data &amp; digital skills</h3>
+          <p data-i18n="about.sk2.d">Hands-on experience with EViews and basic familiarity with Stata and SPSS. Uses Microsoft Office and generative AI tools for research and productivity.</p>
+          <div class="tags"><span class="tag">EViews</span><span class="tag">Stata</span><span class="tag">SPSS</span><span class="tag">Word</span><span class="tag">PowerPoint</span></div>
+        </article>
+        <article class="col">
+          <h3 data-i18n="about.sk3.t">Project management &amp; collaboration</h3>
+          <p data-i18n="about.sk3.d">Project planning, teamwork and leadership.</p>
+        </article>
+        <article class="col">
+          <h3 data-i18n="about.sk4.t">Business &amp; communication</h3>
+          <p data-i18n="about.sk4.d">Communication, active listening and problem-solving.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" aria-labelledby="lang-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="lang-h" data-i18n="about.lang.h">Languages</h2>
+        <hr class="short-rule">
+      </div>
+      <div class="cols3">
+        <article class="col">
+          <h3 data-i18n="about.lang.vi">Vietnamese</h3>
+          <p data-i18n="about.lang.vi.d">Native</p>
+        </article>
+        <article class="col">
+          <h3 data-i18n="about.lang.en">English</h3>
+          <p>VSTEP 7.0 – B2</p>
+        </article>
+        <article class="col">
+          <h3 data-i18n="about.lang.zh">Chinese</h3>
+          <p data-i18n="about.lang.zh.d">Currently studying HSK 2</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section tint" aria-labelledby="ex-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="ex-h" data-i18n="about.ex.h">Extracurricular activities</h2>
         <hr class="short-rule">
       </div>
       <div class="entries">
         <article class="entry">
-          <p class="when">2025 · City</p>
-          <h3>Invited talk, conference name</h3>
+          <p class="when" data-i18n="about.ex1.w">Aug 24–28, 2026</p>
+          <h3 data-i18n="about.ex1.t">International Summer School</h3>
+          <p data-i18n="about.ex1.o">School of Information Engineering, Zhongnan University of Economics and Law, China</p>
         </article>
         <article class="entry">
-          <p class="when">2024 · Awarding body</p>
-          <h3>Award or fellowship name</h3>
+          <p class="when" data-i18n="about.ex2.w">Aug 24 – Sep 4, 2026</p>
+          <h3 data-i18n="about.ex2.t">Chinese Online Course</h3>
+          <p data-i18n="about.ex2.o">Ningbo Polytechnic University, China</p>
+        </article>
+        <article class="entry">
+          <p class="when" data-i18n="about.ex3.w">Jul 15–18, 2026</p>
+          <h3 data-i18n="about.ex3.t">Intelligent New Energy Vehicle Technology program</h3>
+          <p data-i18n="about.ex3.o">Zhejiang Technical Institute of Economics</p>
+        </article>
+        <article class="entry">
+          <p class="when" data-i18n="about.ex4.w">Jul 13–22, 2026</p>
+          <h3 data-i18n="about.ex4.t">Chinese Music Culture and Its Global Communication Online Summer Camp</h3>
+          <p data-i18n="about.ex4.o">Xi’an Jiaotong University</p>
+        </article>
+        <article class="entry">
+          <p class="when" data-i18n="about.ex5.w">Jul 6–17, 2026</p>
+          <h3 data-i18n="about.ex5.t">Hubei University Online Summer Camp</h3>
+          <p data-i18n="about.ex5.o">Hubei University, China</p>
+        </article>
+        <article class="entry">
+          <p class="when" data-i18n="about.ex6.w">Oct – Dec 2023</p>
+          <h3 data-i18n="about.ex6.t">Content Team Member</h3>
+          <p data-i18n="about.ex6.o">International Economics and Business Club, Thuongmai University</p>
         </article>
       </div>
     </div>
@@ -110,9 +184,12 @@
 </main>
 
 <footer class="foot">
-  <a href="index.html">© 2026 Alex Morgan</a>
+  <a href="index.html">© 2026 <span data-i18n="name">Tran Thi Lan Anh</span></a>
   <button type="button" class="toggle" data-theme-toggle aria-pressed="false"><svg viewBox="0 0 16 16" width="13" height="13" aria-hidden="true"><circle cx="8" cy="8" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 1.5a6.5 6.5 0 0 0 0 13z" fill="currentColor"/></svg><span data-theme-label>Dark</span></button>
-  <a href="https://github.com/tuannguyen8390/sciencefolio" rel="noopener">Built with Sciencefolio</a>
+  <span>
+    <a href="mailto:tranthilananh250105@gmail.com">Email</a> ·
+    <a href="https://www.linkedin.com/in/tran-thi-lan-anh-603894402/" rel="noopener">LinkedIn</a>
+  </span>
 </footer>
 
 </body>
