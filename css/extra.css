@@ -185,3 +185,39 @@ html[data-theme="dark"] { --hl: #7fb0ff; }
 @media (max-width: 640px) {
   .highlights h3 { white-space: normal; }
 }
+
+/* Retail project: file buttons that open a small View / Download menu */
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+}
+.viewmenu { position: relative; }
+.viewmenu summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  user-select: none;
+}
+.viewmenu summary::-webkit-details-marker { display: none; }
+.viewmenu summary::after { content: " ▾"; font-size: .85em; }
+.viewmenu[open] summary::after { content: " ▴"; }
+.viewmenu .menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+  min-width: 230px;
+  display: flex;
+  flex-direction: column;
+  padding: 6px;
+  text-align: left;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  border-radius: 6px;
+}
+.viewmenu .menu a { padding: 9px 12px; white-space: nowrap; text-decoration: none; border-radius: 4px; }
+.viewmenu .menu a:hover, .viewmenu .menu a:focus-visible { background: var(--surface); }
