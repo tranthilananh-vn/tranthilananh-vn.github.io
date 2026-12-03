@@ -230,7 +230,7 @@ html[data-theme="dark"] {
 }
 
 /* Home intro: centred and justified */
-.hero .statement { text-align: justify; text-align-last: center; text-justify: inter-word; }
+.hero .statement { text-align: center; text-wrap: balance; hyphens: none; }
 
 /* Dark navy band (Home highlights, About skills, Achievements moments) */
 .section.band { background: var(--band); color: #dbe4f5; }
@@ -331,3 +331,69 @@ html[data-theme="dark"] {
 .acard .atitle { font-size: 1.02rem; line-height: 1.25; margin: 6px 0 4px; color: var(--ptitle); }
 .acard .aorg { font-size: .88rem; margin: 0; }
 .cert.card { padding: 12px; }
+
+
+/* =====================================================================
+   Wider layout (v19)
+   These blocks are wider than the text column and centred on the screen.
+   ===================================================================== */
+:root { --bleed: min(1320px, 94vw); }
+
+.skills-grid, .entries.xgrid, .projects, .gallery {
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  width: var(--bleed);
+  max-width: none;
+}
+
+/* Home intro: no justify, no stretched gaps */
+.hero .statement { max-width: 46ch; margin-left: auto; margin-right: auto; }
+
+/* Skills: full width, 2 x 2, text centred (no justify gaps) */
+.skills-grid { width: min(1180px, 92vw); gap: clamp(36px, 5vw, 80px) clamp(40px, 6vw, 96px); }
+.skills-grid .col p { text-align: center; text-align-last: auto; text-wrap: balance; max-width: 56ch; }
+
+/* Extracurricular: three per row, every card the same height */
+.entries.xgrid { width: min(1180px, 92vw); grid-auto-rows: 1fr; align-items: stretch; }
+.xgrid .entry {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.xgrid .entry .cert-link { margin-top: auto; padding-top: 6px; }
+@media (max-width: 860px) { .entries.xgrid { grid-auto-rows: auto; } }
+
+/* Research & Projects: much wider cards */
+.projects { gap: 28px; }
+.projects.single { grid-template-columns: minmax(0, 820px); width: min(820px, 94vw); }
+@media (max-width: 760px) { .projects { grid-template-columns: 1fr; } }
+
+/* Awards: four per row */
+.awards { width: min(1320px, 94vw); position: relative; left: 50%; transform: translateX(-50%); max-width: none; }
+.acard { flex: 0 0 calc((100% - 72px) / 4); }
+@media (max-width: 1100px) { .acard { flex-basis: calc((100% - 48px) / 3); } }
+@media (max-width: 860px)  { .acard { flex-basis: calc((100% - 24px) / 2); } }
+@media (max-width: 560px)  { .acard { flex-basis: 100%; } }
+
+/* International programs: all five in one row */
+.certs.progs {
+  flex-wrap: nowrap;
+  gap: 20px;
+  width: min(1440px, 94vw);
+  max-width: none;
+  position: relative;
+  left: 50%;
+  transform: translateX(-50%);
+  align-items: stretch;
+}
+.certs.progs .cert { flex: 1 1 0; min-width: 0; max-width: 300px; }
+@media (max-width: 1100px) {
+  .certs.progs { flex-wrap: wrap; }
+  .certs.progs .cert { flex: 1 1 240px; }
+}
+
+/* Moments gallery: a bit wider */
+.gallery { width: min(1180px, 92vw); }
