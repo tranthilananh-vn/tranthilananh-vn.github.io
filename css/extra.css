@@ -58,8 +58,6 @@
 /* Research & Projects cards */
 .project .role { font-weight: 600; }
 .project .host { max-width: 62ch; margin-left: auto; margin-right: auto; font-size: .95em; }
-.project .award { margin-top: 16px; text-align: center; }
-.project .award strong { color: var(--accent); }
 
 .shots {
   display: grid;
@@ -119,24 +117,6 @@
 .gallery img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
 @media (max-width: 640px) { .gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 
-/* Scroll reveal (only active when js-motion is set on <html>) */
-.js-motion .hero > *,
-.js-motion .section-head,
-.js-motion .prose,
-.js-motion .entry,
-.js-motion .col,
-.js-motion .cert,
-.js-motion .gallery a,
-.js-motion .btn-row,
-.js-motion .more {
-  opacity: 0;
-  transform: translateY(28px);
-  transition: opacity .8s ease var(--d, 0ms), transform .8s cubic-bezier(.2, .7, .2, 1) var(--d, 0ms);
-}
-.js-motion .is-in { opacity: 1 !important; transform: none !important; }
-@media (prefers-reduced-motion: reduce) {
-  .js-motion * { transition: none !important; }
-}
 
 /* Company links, award links, certificate links */
 .ext-link { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
@@ -221,3 +201,133 @@ html[data-theme="dark"] { --hl: #7fb0ff; }
 }
 .viewmenu .menu a { padding: 9px 12px; white-space: nowrap; text-decoration: none; border-radius: 4px; }
 .viewmenu .menu a:hover, .viewmenu .menu a:focus-visible { background: var(--surface); }
+
+/* =====================================================================
+   Look & feel: gold accent, navy bands, cards, project cards, awards
+   ===================================================================== */
+:root {
+  --gold: #e3b656;
+  --band: #14213d;
+  --ptitle: #1e3a8a;
+  --card-bg: #ffffff;
+  --card-bd: #d5dbe6;
+  --card-sh: rgba(20, 33, 61, .08);
+  --card-sh-h: rgba(20, 33, 61, .18);
+  --badge-bg: #fbf1d6;
+  --badge-tx: #6b4a08;
+  --chip-bg: #e6eaf1;
+}
+html[data-theme="dark"] {
+  --band: #1b2b4d;
+  --ptitle: #a9c4f5;
+  --card-bg: #16213a;
+  --card-bd: #2a3a58;
+  --card-sh: rgba(0, 0, 0, .35);
+  --card-sh-h: rgba(0, 0, 0, .55);
+  --badge-bg: rgba(227, 182, 86, .16);
+  --badge-tx: #e3b656;
+  --chip-bg: #22304d;
+}
+
+/* Home intro: centred and justified */
+.hero .statement { text-align: justify; text-align-last: center; text-justify: inter-word; }
+
+/* Dark navy band (Home highlights, About skills, Achievements moments) */
+.section.band { background: var(--band); color: #dbe4f5; }
+.band h1, .band h2, .band h3 { color: #fff; }
+.band .short-rule { background: var(--gold); border-color: var(--gold); color: var(--gold); }
+.band p, .band li { color: #dbe4f5; }
+.band a { color: var(--gold); }
+.band .tag { color: #c9d3e6; }
+.band .highlights h3 { color: var(--gold); }
+.band .col p { color: #c9d3e6; }
+
+/* Cards */
+.card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-bd);
+  border-radius: 10px;
+  box-shadow: 0 2px 10px var(--card-sh);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.hoverlift:hover { transform: translateY(-3px); box-shadow: 0 10px 24px var(--card-sh-h); }
+@keyframes flash {
+  0%   { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+  20%  { box-shadow: 0 0 0 5px rgba(37, 99, 235, .55); }
+  100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0); }
+}
+.acard:target, .cert:target, .pcard:target { animation: flash 2.6s ease-out 1; }
+
+.chip, .badge { display: inline-block; font-size: .78rem; border-radius: 99px; padding: 2px 10px; }
+.chip { background: var(--chip-bg); }
+.badge { background: var(--badge-bg); border: 1px solid var(--gold); color: var(--badge-tx); }
+
+/* About: skills */
+.skills-grid .col p { text-align: justify; text-align-last: center; text-justify: inter-word; }
+.skills-grid .tags { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 12px; margin: 10px 0 0; }
+.skills-grid .tags + .tags { margin-top: 4px; }
+
+/* About: extracurricular, three per row */
+.entries.xgrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  max-width: var(--wide);
+  margin-left: auto;
+  margin-right: auto;
+}
+.xgrid .entry { padding: 16px 14px; text-align: center; margin: 0; }
+.xgrid .entry h3 { font-size: .98rem; line-height: 1.3; }
+.xgrid .entry p { font-size: .88rem; }
+@media (max-width: 860px) { .entries.xgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .entries.xgrid { grid-template-columns: 1fr; } }
+
+/* Research: collapsible project cards, two per row */
+.pcontrols { display: flex; justify-content: center; gap: 10px; margin-top: 4px; }
+.pcontrols .btn { font: inherit; cursor: pointer; }
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  max-width: var(--wide);
+  margin: 0 auto;
+}
+.projects.single { grid-template-columns: minmax(0, 460px); justify-content: center; }
+.projects:has(details[open]) { align-items: start; }
+@media (max-width: 760px) { .projects { grid-template-columns: 1fr; } }
+
+.pcard { text-align: center; scroll-margin-top: 24px; margin: 0; }
+.pcard > summary { display: block; list-style: none; cursor: pointer; padding: 16px 18px; }
+.pcard > summary::-webkit-details-marker { display: none; }
+.pcard > summary::marker { content: ""; }
+.pcard .when { display: block; }
+.pcard .ptitle { font-size: 1.02rem; line-height: 1.3; margin: 6px 0 10px; color: var(--ptitle); }
+.pcard .chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin: 0 0 10px; }
+.pcard .psum { display: block; font-size: .92rem; line-height: 1.45; margin: 0 0 12px; }
+.pcard .more-btn { display: inline-block; font-size: .85rem; color: var(--ptitle); border: 1px solid var(--ptitle); border-radius: 6px; padding: 4px 12px; }
+.pcard .lbl-open { display: none; }
+.pcard[open] .lbl-open { display: inline; }
+.pcard[open] .lbl-closed { display: none; }
+.pcard .pbody { padding: 14px 18px 18px; border-top: 1px solid var(--card-bd); }
+.pcard .pbody .alt-title { margin-top: 0; }
+.pcard .pbody .details { max-width: none; }
+.pcard .shots { max-width: none; }
+.pcard .award-link { margin: 12px 0 0; }
+
+/* Achievements: awards, three per row (3 + 3 + 2) */
+.awards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 28px 24px;
+  max-width: var(--wide);
+  margin: 0 auto;
+}
+.acard { flex: 0 0 calc((100% - 48px) / 3); padding: 12px; text-align: center; scroll-margin-top: 24px; margin: 0; }
+@media (max-width: 860px) { .acard { flex-basis: calc((100% - 24px) / 2); } }
+@media (max-width: 560px) { .acard { flex-basis: 100%; } }
+.acard .aimg { display: block; background: var(--surface); border-radius: 6px; overflow: hidden; margin-bottom: 10px; }
+.acard .aimg img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; }
+.acard .atitle { font-size: 1.02rem; line-height: 1.25; margin: 6px 0 4px; color: var(--ptitle); }
+.acard .aorg { font-size: .88rem; margin: 0; }
+.cert.card { padding: 12px; }
